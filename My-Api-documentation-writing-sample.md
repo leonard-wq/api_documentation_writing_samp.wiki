@@ -1,0 +1,27 @@
+This is the technical writing portfolio of Leonard Osawe
+
+
+
+# Sample Stripe API Documentation
+## Introduction
+  What is stripe; What's this API all about; Use this API for ... finance Management of online store...
+## How to connect to the stripe API
+... To connect to the stripe API, you need to use the https://api.stripe.com base URL.
+You also need to register for an account on stripe.com, to be able to get full access...
+
+##How to Authenticate to stripe API
+go there... do that ... obtain the API key.
+Stripe API supports the following types of authentication:
+- bearer token ....
+give an example how it may look like: "Authorization: Bearer sk_test_51SKIX01beb0g1QFfwKJpT7wSOgUsvSa2UFdqI6JDwlQhgm3nzjMVCYCxHFuD5bcURJ17JlESrpD0jGJtuXaorZH100rGPawgje"
+
+## Request and Responses of the Stripe API
+
+What are the requests you can use....
+What can you expect as a response..
+
+## Functionality 
+What can one do using the Stripe API?
+
+As a developer using the stripe API you can:
+- Check the balance on a credit card
