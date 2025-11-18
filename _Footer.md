@@ -1,10 +1,6 @@
 # Getting started #
 ## Welcome to Yellow Card ## 
-### This page will guide you on how you integrate our Payment  API to expand your local fiat on & off-ramp payment capabilities across 20 African countries.
-
-
-What products do we offer you:
-Digital Asset infrastructure:
+### This page will guide you on how you integrate our Payment  API to expand your local fiat on & off-ramp payment capabilities across 20 African countries. What products do we offer you:Digital Asset infrastructure:
 Send & Receive Stablecoins
 Send and receive Stablecoins with any wallet globally. Move assets instantly across 30+ blockchains (Ethereum, Tron, Solana, and more). 
 Custodial & Self-Custody Wallets & Subwallets
